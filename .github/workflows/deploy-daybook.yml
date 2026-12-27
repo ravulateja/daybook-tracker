@@ -1,18 +1,19 @@
 name: Deploy Daybook for Safari
+
 on:
   push:
     branches: [main]
-    paths:
-      - '.'
-      - '.github/workflows/deploy-daybook.yml'
   workflow_dispatch:
+
 permissions:
   contents: read
   pages: write
   id-token: write
+
 concurrency:
   group: daybook-pages
   cancel-in-progress: true
+
 jobs:
   deploy:
     environment:
@@ -24,6 +25,6 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: pwa
+          path: .
       - id: deployment
         uses: actions/deploy-pages@v4
