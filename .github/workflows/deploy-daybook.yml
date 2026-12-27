@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'pwa/**'
+      - '.'
       - '.github/workflows/deploy-daybook.yml'
   workflow_dispatch:
 permissions:
