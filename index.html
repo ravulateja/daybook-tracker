@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#096653">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Daybook">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/daybook.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/daybook.svg">
+<link rel="stylesheet" href="style.css">
+<title>Daybook</title>
+</head>
+<body>
+<header class="top"><div class="brand"><span class="brandmark">D</span><div><strong>Daybook</strong><small>26-week learning tracker</small></div></div><button id="installHelp" class="quiet" aria-label="How to install">＋</button></header>
+<main id="app" aria-live="polite"><div class="loading">Opening your study plan…</div></main>
+<nav class="tabs" aria-label="Main navigation">
+<button data-tab="daily" class="active"><span>◷</span>Daily</button><button data-tab="plan"><span>▤</span>Plan</button><button data-tab="quiz"><span>✓</span>Quiz</button><button data-tab="cards"><span>▱</span>Cards</button><button data-tab="stats"><span>▥</span>Stats</button>
+</nav>
+<div id="toast" class="toast" role="status"></div>
+<dialog id="installDialog"><button class="dialog-close" aria-label="Close">×</button><p class="eyebrow">SAVE DAYBOOK ON YOUR IPHONE</p><h2>Add to Home Screen</h2><ol><li>Open this page in <strong>Safari</strong>.</li><li>Tap the <strong>Share</strong> button.</li><li>Choose <strong>Add to Home Screen</strong>, then tap Add.</li></ol><p>After the first load, Daybook can open offline. Your progress stays in Safari on this iPhone.</p></dialog>
+<script src="app.js" defer></script>
+</body>
+</html>

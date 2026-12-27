@@ -1,0 +1,14 @@
+{
+  "name": "Daybook · 26 Week Learning Tracker",
+  "short_name": "Daybook",
+  "description": "Offline 26 week Python, audio, machine learning and C++ study tracker.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f6f1",
+  "theme_color": "#096653",
+  "icons": [
+    {"src":"icons/daybook.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
